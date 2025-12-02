@@ -1,0 +1,21 @@
+# GET http://localhost:3000/poll/1
+GET http://localhost:3000/poll/1
+
+###
+POST http://localhost:3000/poll
+Content-Type: application/json
+
+{
+  "name": "who is your favorite football player?",
+  "options": ["Ronaldo", "Messi", "Neymar"]
+}
+
+###
+POST http://localhost:3000/poll/vote
+Content-Type: application/json
+
+{
+  "pollId": "1",
+  "option": "React"
+}
+
